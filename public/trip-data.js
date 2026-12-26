@@ -676,9 +676,17 @@ const TRIP = {
           "suggested": true
         },
         {
+          "n": "Sixty Years of Dining",
+          "q": "Sixty Years of Dining 六十年麵店 台北 康定路79號",
+          "category": "Food",
+          "s": "Traditional Taiwanese meals and braised dishes, a short walk from Longshan Temple.",
+          "hours": "9:00 AM - 7:00 PM · closed Sundays",
+          "suggested": true
+        },
+        {
           "n": "Liangxi Hao 兩喜號",
           "q": "兩喜號 西園店 台北 西園路一段194號",
-          "s": "Squid soup and braised-pork rice near Longshan Temple.",
+          "s": "Squid soup and braised-pork rice near Longshan Temple. Similar to Sixty Years of Dining, so skip one if you're full.",
           "hours": "10:00 AM - 11:30 PM",
           "category": "Food",
           "source": "https://claude.ai/artifact/U7cknpHNtx9wpXbHzTT2PC",
@@ -1061,14 +1069,6 @@ const TRIP = {
         "q": "No. 37, Lane 36, Sec. 2, Zhongshan N. Rd, Zhongshan District, Taipei 10491"
       },
       "events": [
-        {
-          "n": "Sixty Years of Dining",
-          "q": "Sixty Years of Dining 六十年麵店 台北 康定路79號",
-          "category": "Food",
-          "s": "Traditional Taiwanese meals and braised dishes.",
-          "hours": "9:00 AM - 7:00 PM · closed Sundays",
-          "suggested": true
-        },
         {
           "n": "Pineapple cake making class",
           "s": "Booked · Kuo Yuan Ye flagship, No. 546, Wenlin Rd, Shilin District, Taipei City",
