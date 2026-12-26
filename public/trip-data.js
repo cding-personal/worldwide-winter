@@ -677,10 +677,14 @@ const TRIP = {
         },
         {
           "n": "Sixty Years of Dining",
-          "q": "Sixty Years of Dining 六十年麵店 台北 康定路79號",
+          "q": "一甲子餐飲 台北市萬華區康定路79號",
           "category": "Food",
           "s": "Traditional Taiwanese meals and braised dishes, a short walk from Longshan Temple.",
           "hours": "9:00 AM - 7:00 PM · closed Sundays",
+          "ll": [
+            121.50219,
+            25.04038
+          ],
           "suggested": true
         },
         {
