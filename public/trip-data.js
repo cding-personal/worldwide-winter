@@ -650,8 +650,8 @@ const TRIP = {
       "dn": "1",
       "mo": "Jan",
       "city": "Taipei",
-      "title": "Huashan + Fujin",
-      "sum": "Huashan and Fujin Street shops, then Ningxia near the Airbnb. It’s New Year’s Day, so some shops may open late.",
+      "title": "Longshan + Huashan + Fujin",
+      "sum": "Longshan Temple in the morning, then Huashan and Fujin Street shops, and dinner in Ximen near Smiley Inn. It’s New Year’s Day, so some shops may open late.",
       "sleep": {
         "name": "Smiley Inn Ximen",
         "link": "taipeiAirbnb",
@@ -662,6 +662,32 @@ const TRIP = {
         "q": "No. 67, Chengdu Rd, Wanhua District, Taipei 108"
       },
       "events": [
+        {
+          "n": "Longshan Temple 龍山寺",
+          "q": "Longshan Temple 龍山寺",
+          "s": "An early temple visit, about 1 km from Smiley Inn.",
+          "hours": "6:00 AM - 10:00 PM",
+          "category": "Sightseeing",
+          "source": "https://claude.ai/artifact/U7cknpHNtx9wpXbHzTT2PC",
+          "ll": [
+            121.49987,
+            25.03731
+          ],
+          "suggested": true
+        },
+        {
+          "n": "Liangxi Hao 兩喜號",
+          "q": "兩喜號 西園店 台北 西園路一段194號",
+          "s": "Squid soup and braised-pork rice near Longshan Temple.",
+          "hours": "10:00 AM - 11:30 PM",
+          "category": "Food",
+          "source": "https://claude.ai/artifact/U7cknpHNtx9wpXbHzTT2PC",
+          "ll": [
+            121.49923,
+            25.03614
+          ],
+          "suggested": true
+        },
         {
           "n": "Fu Hang Soy Milk",
           "q": "Fu Hang Soy Milk Taipei",
@@ -705,7 +731,7 @@ const TRIP = {
           "n": "FUJIN TREE 355",
           "s": "Clothing and homeware",
           "q": "富錦樹355選物店",
-          "hours": "12:00 PM - 7:30 PM daily",
+          "hours": "12:00 PM - 7:30 PM daily · no New Year’s closure posted",
           "hoursSource": "https://www.fujintree355.com/en/pages/about-us",
           "ll": [
             121.55788,
@@ -725,30 +751,30 @@ const TRIP = {
           "suggested": true
         },
         {
-          "n": "Huang Ji Braised Pork",
-          "q": "Huang Ji Braised Pork Taipei",
-          "category": "Food",
-          "s": "Taiwanese braised-pork rice and side dishes.",
-          "hours": "Hours to confirm",
+          "n": "DOU SHOP Ximen",
+          "q": "DOU SHOP XIMEN 台北 漢口街二段90巷8弄3號",
+          "s": "Supreme, Stussy and Human Made, close to Smiley Inn. Closed Tuesdays.",
+          "hours": "2:00 - 8:00 PM weekdays · until 9:00 PM weekends",
+          "category": "Shopping",
+          "source": "https://claude.ai/artifact/U7cknpHNtx9wpXbHzTT2PC",
+          "suggested": true,
           "ll": [
-            121.5241606,
-            25.0636172
-          ],
-          "suggested": true
+            121.5041566,
+            25.0458798
+          ]
         },
         {
-          "n": "Ningxia Night Market",
-          "s": "Street-food dinner and snacks.",
-          "q": "Ningxia Night Market Taipei",
-          "t": "",
-          "badge": "",
-          "coord": "ningxia",
+          "n": "Wulao Hot Pot Ximen 無老鍋",
+          "q": "Wulao Hot Pot Ximen 無老鍋",
+          "s": "Hot-pot dinner about 0.3 km from Smiley Inn.",
+          "hours": "11:00 AM - 4:00 AM · per shared plan",
+          "category": "Food",
+          "source": "https://claude.ai/artifact/U7cknpHNtx9wpXbHzTT2PC",
           "ll": [
-            121.515222,
-            25.0561876
+            121.5089386,
+            25.0427074
           ],
-          "hours": "5:00 - 11:30 PM daily · individual stalls vary",
-          "hoursSource": "https://www.travel.taipei/en/attraction/details/1689"
+          "suggested": true
         },
         {
           "n": "Pack for Tainan",
@@ -1024,7 +1050,7 @@ const TRIP = {
       "mo": "Jan",
       "city": "Taipei",
       "title": "Ximen + cake class",
-      "sum": "Slow day with the pineapple cake class. DOU SHOP is closed on Tuesdays.",
+      "sum": "Pineapple cake class in the morning, Ximen shops in the afternoon, then Ningxia Night Market near the Airbnb.",
       "sleep": {
         "name": "Hilltop Sunshine · Timber",
         "link": "taipeiAirbnb2",
@@ -1036,19 +1062,6 @@ const TRIP = {
       },
       "events": [
         {
-          "n": "Longshan Temple 龍山寺",
-          "q": "Longshan Temple 龍山寺",
-          "s": "A historic temple that pairs well with a Ximen morning.",
-          "hours": "6:00 AM - 10:00 PM",
-          "category": "Sightseeing",
-          "source": "https://claude.ai/artifact/U7cknpHNtx9wpXbHzTT2PC",
-          "ll": [
-            121.49987,
-            25.03731
-          ],
-          "suggested": true
-        },
-        {
           "n": "Sixty Years of Dining",
           "q": "Sixty Years of Dining 六十年麵店 台北 康定路79號",
           "category": "Food",
@@ -1057,34 +1070,21 @@ const TRIP = {
           "suggested": true
         },
         {
-          "n": "Liangxi Hao 兩喜號",
-          "q": "兩喜號 西園店 台北 西園路一段194號",
-          "s": "Squid soup and braised-pork rice near Longshan Temple.",
-          "hours": "10:00 AM - 11:30 PM",
-          "category": "Food",
-          "source": "https://claude.ai/artifact/U7cknpHNtx9wpXbHzTT2PC",
+          "n": "Pineapple cake making class",
+          "s": "Booked · Kuo Yuan Ye flagship, No. 546, Wenlin Rd, Shilin District, Taipei City",
+          "q": "No. 546, Wenlin Rd, Shilin District, Taipei City",
+          "t": "10:00 AM - 12:00 PM",
+          "badge": "Booked",
+          "coord": null,
           "ll": [
-            121.49923,
-            25.03614
-          ],
-          "suggested": true
+            121.5241468,
+            25.0974546
+          ]
         },
         {
-          "n": "Pineapple cake making class",
-  "s": "Booked · Kuo Yuan Ye flagship, No. 546, Wenlin Rd, Shilin District, Taipei City",
-  "q": "No. 546, Wenlin Rd, Shilin District, Taipei City",
-  "t": "10:00 AM - 12:00 PM",
-  "badge": "Booked",
-  "coord": null,
-  "ll": [
-  121.5241468,
-  25.0974546
-  ]
-  },
-        {
           "tag": "eat",
-          "n": "Lao Shan Dong · brunch",
-          "s": "Slow start in Ximen",
+          "n": "Lao Shan Dong · lunch",
+          "s": "Lunch in Ximen after class",
           "q": "Lao Shan Dong Homemade Noodles Taipei",
           "coord": null,
           "ll": [
@@ -1093,6 +1093,18 @@ const TRIP = {
           ],
           "hours": "10:30 AM - 9:30 PM daily",
           "hoursSource": "https://cuddlefish.app/p/lao-shan-dong-homemade-noodles-taipei-city/"
+        },
+        {
+          "n": "Huang Ji Braised Pork",
+          "q": "Huang Ji Braised Pork Taipei",
+          "category": "Food",
+          "s": "Taiwanese braised-pork rice near Minquan W Rd station, on the way back from class.",
+          "hours": "Hours to confirm",
+          "ll": [
+            121.5241606,
+            25.0636172
+          ],
+          "suggested": true
         },
         {
           "tag": "shop",
@@ -1104,19 +1116,6 @@ const TRIP = {
           "ll": [
             121.5077207,
             25.0427885
-          ]
-        },
-        {
-          "n": "DOU SHOP Ximen",
-          "q": "DOU SHOP XIMEN 台北 漢口街二段90巷8弄3號",
-          "s": "Supreme, Stussy and Human Made. Closed Tuesdays.",
-          "hours": "2:00 - 8:00 PM weekdays · until 9:00 PM weekends",
-          "category": "Shopping",
-          "source": "https://claude.ai/artifact/U7cknpHNtx9wpXbHzTT2PC",
-          "suggested": true,
-          "ll": [
-            121.5041566,
-            25.0458798
           ]
         },
         {
@@ -1170,19 +1169,6 @@ const TRIP = {
           "hoursSource": "https://travel.taipei/en/gourmet/details/609"
         },
         {
-          "n": "Wulao Hot Pot Ximen 無老鍋",
-          "q": "Wulao Hot Pot Ximen 無老鍋",
-          "s": "A group-friendly hot-pot alternative near Ximen.",
-          "hours": "11:00 AM - 4:00 AM · per shared plan",
-          "category": "Food",
-          "source": "https://claude.ai/artifact/U7cknpHNtx9wpXbHzTT2PC",
-          "ll": [
-            121.5089386,
-            25.0427074
-          ],
-          "suggested": true
-        },
-        {
           "n": "Fuhong Beef Noodles",
           "q": "Fuhong Beef Noodles Taipei",
           "category": "Food",
@@ -1193,6 +1179,20 @@ const TRIP = {
             25.04759
           ],
           "suggested": true
+        },
+        {
+          "n": "Ningxia Night Market",
+          "s": "Street-food dinner about 0.6 km from the Zhongshan Airbnb.",
+          "q": "Ningxia Night Market Taipei",
+          "t": "",
+          "badge": "",
+          "coord": "ningxia",
+          "ll": [
+            121.515222,
+            25.0561876
+          ],
+          "hours": "5:00 - 11:30 PM daily · individual stalls vary",
+          "hoursSource": "https://www.travel.taipei/en/attraction/details/1689"
         },
         {
           "n": "Pack for Guam",
