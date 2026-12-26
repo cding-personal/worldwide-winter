@@ -1070,6 +1070,14 @@ const TRIP = {
           "suggested": true
         },
         {
+          "n": "Pineapple cake making class",
+          "s": "Booked · venue address still needed from your class confirmation.",
+          "q": "",
+          "t": "10:00 AM - 12:00 PM",
+          "badge": "Booked",
+          "coord": null
+        },
+        {
           "tag": "eat",
           "n": "Lao Shan Dong · brunch",
           "s": "Slow start in Ximen",
@@ -1093,14 +1101,6 @@ const TRIP = {
             121.5077207,
             25.0427885
           ]
-        },
-        {
-          "n": "Pineapple cake making class",
-          "s": "Booked · venue address still needed from your class confirmation.",
-          "q": "",
-          "t": "2:00 - 4:00 PM",
-          "badge": "Booked",
-          "coord": null
         },
         {
           "n": "DOU SHOP Ximen",
