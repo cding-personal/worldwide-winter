@@ -1071,12 +1071,16 @@ const TRIP = {
         },
         {
           "n": "Pineapple cake making class",
-          "s": "Booked · venue address still needed from your class confirmation.",
-          "q": "",
-          "t": "10:00 AM - 12:00 PM",
-          "badge": "Booked",
-          "coord": null
-        },
+  "s": "Booked · Kuo Yuan Ye flagship, No. 546, Wenlin Rd, Shilin District, Taipei City",
+  "q": "No. 546, Wenlin Rd, Shilin District, Taipei City",
+  "t": "10:00 AM - 12:00 PM",
+  "badge": "Booked",
+  "coord": null,
+  "ll": [
+  121.5241468,
+  25.0974546
+  ]
+  },
         {
           "tag": "eat",
           "n": "Lao Shan Dong · brunch",
